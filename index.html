@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oryn — Legal</title>
+<style>
+  :root{
+    --bg:#0D0A1A; --bg2:#1A1230;
+    --text:#EDEAF7; --muted:#AFA9EC; --dim:#8B85B8;
+    --gold:#FAC775; --line:rgba(83,74,183,.35);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(circle at 50% 30%, rgba(127,119,221,.16) 0%, transparent 60%),
+      linear-gradient(160deg,var(--bg) 0%,var(--bg2) 100%);
+    background-attachment:fixed;
+    color:var(--text);
+    font:16px/1.7 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;
+    min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px 20px;
+  }
+  .wrap{max-width:520px;width:100%;text-align:center}
+  .brand{font-size:13px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);font-weight:700}
+  h1{font-size:40px;margin:14px 0 8px;font-weight:800;letter-spacing:-1px}
+  .tag{color:var(--muted);margin-bottom:40px}
+  a.card{
+    display:block;text-decoration:none;text-align:left;
+    background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:16px;
+    padding:20px 22px;margin-bottom:14px;transition:border-color .15s,background .15s}
+  a.card:hover{border-color:rgba(250,199,117,.5);background:rgba(255,255,255,.06)}
+  a.card .t{font-size:18px;font-weight:700;color:#fff}
+  a.card .d{font-size:14px;color:var(--dim);margin-top:3px}
+  footer{margin-top:36px;color:var(--dim);font-size:14px}
+  footer a{color:var(--gold)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">Oryn</div>
+  <h1>Legal</h1>
+  <p class="tag">Oryn: Life RPG — turn your life into a quest.</p>
+
+  <a class="card" href="privacy.html">
+    <div class="t">Privacy Policy</div>
+    <div class="d">What we collect, why, who it goes to, and your rights · EN / SR</div>
+  </a>
+
+  <a class="card" href="terms.html">
+    <div class="t">Terms of Use</div>
+    <div class="d">Accounts, subscriptions, virtual items, AI disclaimer · EN / SR</div>
+  </a>
+
+  <footer>
+    © 2026 Oryn · <a href="mailto:p.dzunic@outlook.com">p.dzunic@outlook.com</a>
+  </footer>
+</div>
+</body>
+</html>
